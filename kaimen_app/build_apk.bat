@@ -15,7 +15,15 @@ echo mhj123456
 echo.
 echo === 开始构建 APK ===
 echo.
-echo Y | eas build -p android --profile preview --no-wait
+echo [重要提示] 
+echo 1. 接下来程序会询问是否生成新的 Keystore (密钥库)。
+echo 2. 请直接按键盘上的 'Y' 键，然后回车。
+echo 3. 如果询问其他问题，也请一律选 'Y' 或默认选项。
+echo.
+echo 正在启动构建程序...
+echo.
+
+eas build -p android --profile preview --no-wait
 
 echo.
 echo ==========================================
