@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "一键开门",
+    "slug": "kaimen-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.kaimen.app"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "1f3db9ce-18f5-4dcc-94ec-0cadec06298e"
+      }
+    },
+    "owner": "thesharkxx"
+  }
+}
